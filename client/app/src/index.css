@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        font-family: 'RedHatDisplay-Variable', system-ui, sans-serif;
+    }
+}
+
+@layer components {
+    :root {
+        --header-height: 94px;
+        --sidebar-width: theme('sidebar.width');
+    }
+
+    header {
+        height: var(--header-height);
+    }
+
+    .program-bar {
+        /* margin-left: var(--sidebar-width); */
+        /* margin-top: var(--header-height); */
+        text-align: center;
+    }
+
+    .wrapper {
+        margin-left: var(--sidebar-width);
+        padding-top: var(--header-height);
+        min-height: 100vh;
+        @apply flex flex-col;
+    }
+
+    .sidebar {
+        @apply fixed left-0 bottom-0 z-20;
+        top: var(--header-height);
+        width: var(--sidebar-width);
+        /* height: calc(100vh - 72px - 92px); */
+        overflow-y: auto;
+        transition: transform 0.3s theme('cubicBezier.val');
+    }
+    .sidebar-out .sidebar {
+        transform: translate3d(calc(-1 * var(--sidebar-width)), 0, 0);
+    }
+    .sidebar-in .sidebar {
+        transform: translate3d(0, 0, 0);
+    }
+
+    .checkbox:checked {
+        background-color: theme('checkbox.bg');
+        background-image: none;
+        position: relative;
+    }
+
+    .checkbox:checked::before {
+        content: '\f00c';
+        font-family: 'Font Awesome 6 Pro';
+        position: absolute;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        
+    }
+    
+    @media (min-width: 320px){
+        .alt-menu {
+            display: none;
+        }
+        /* .wrapper {
+            height: calc(100vh - 72px - 92px);
+        } */
+    }
+    
+    @media (min-width: 348px) and (max-width: 639px) {
+        /* .wrapper {
+            height: calc(100vh - 72px - 76px);
+        } */
+    }
+    
+    @media (min-width: 640px) {
+        /* .wrapper {
+            height: calc(100vh - 72px - 94px);
+            display: grid;
+            grid-template-columns: theme('sidebar.width') 1fr;
+        } */
+        /* .content {
+            height: 100%;
+            overflow-y: auto;
+        } */
+    }
+
+    @media (min-width: 768px) {
+        .sidebar-collapsed {
+            --sidebar-width: 80px;
+        }
+        .sidebar-out .sidebar, .sidebar-in .sidebar {
+            transform: translate3d(0, 0, 0);
+        }
+    }
+}

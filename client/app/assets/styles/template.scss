@@ -1,0 +1,46 @@
+@use "variables";
+@use "common/common";
+@use "components/components";
+@use "pages/page";
+@use "plugins/plugin";
+
+
+:root {
+    --table-header-color: theme('colors.slate.700');
+    --table-header-fontSize: theme('fontSize.sm');
+    --table-header-fontWeight: theme('fontWeight.semibold');
+    --table-header-backgroundColor: theme('backgroundColor.slate.200');
+    --table-header-padding-inline: theme('padding.3');
+    --table-header-padding-block: theme('padding.2');
+    --table-border-color: theme('borderColor.slate.300');
+    --table-data-fontSize: theme('fontSize.sm');
+    --table-active-row-background: theme('backgroundColor.slate.400');
+    --table-hover-background: #f1f5f9;
+    --table-zebra-pattern-background:theme('backgroundColor.slate.400');
+    --table-height-for-fixed-header: 350px;
+    --table-width-for-fixed-cols: 992px;
+}
+
+body {@apply font-normal;}
+ol {@apply ms-5 list-decimal;}
+
+
+
+// Hover for breadcrumbs
+@media (hover:hover) {
+    .breadcrumbs > ul > li > a {
+      text-decoration: none;
+      &:hover {
+        text-decoration: inherit;
+      }
+    }
+  }
+
+@media (max-width: 767px) {
+    // .sidebar {
+    //     @apply hidden;
+    // }
+    .wrapper {
+        @apply ml-0;
+    }
+}

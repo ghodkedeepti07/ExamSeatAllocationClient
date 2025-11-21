@@ -1,0 +1,93 @@
+// *******  Header ******* //
+
+
+// *******  Header Rounded Profile ******* //
+
+.profile-img {
+    position: relative;
+    cursor: pointer;
+
+    .name {
+        // background-color: $light-purple;
+        background-color: #4F46E5;
+        display: flex; 
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        .letters {
+            // color: $dk-purple;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+    }
+    img {
+        border-radius: 50%;
+    }
+
+    .dd-holder {
+        opacity: 0;
+        height: 0;
+        position: absolute;
+        z-index: -20;
+        right: 0;
+        padding: 0.75rem 1.5rem;
+        background-color: #fff;
+        box-shadow: (0, 16px, 32px, var(--neutral-700));
+        transition: height 0.3s ease-out, opacity 0.3s ease-out;
+        width: auto;
+
+        &.show {
+            opacity: 1;
+            height: auto;
+            z-index: 20;
+        }
+
+        .dd-options {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+    }
+
+    .dd-options {
+        .dd-item {
+            position: relative;
+            transition: background-color 0.3s ease-out;
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: -0.5rem;
+                right: -1.5rem;
+                bottom: -0.5rem;
+                left: -1.5rem;
+                z-index: -1;
+                background-color: transparent;
+            }
+
+            &:hover {
+                &::before {
+                    background-color: hsl(0, 0%, 97%);
+                }
+            }
+
+            &+.dd-item {
+                margin-top: 1rem;
+            }
+
+            .dd-link {
+                display: flex;
+                align-items: center;
+                color: var(--neutral-700);
+                text-decoration: none;
+                font-weight: 450;
+                .isax {
+                    margin-right: 0.75rem;
+                }
+            }
+        }
+    }
+}

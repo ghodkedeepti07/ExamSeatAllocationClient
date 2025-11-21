@@ -1,0 +1,102 @@
+.icard-holder {
+    @apply grid grid-cols-2 gap-4;
+}
+
+.icard-container {
+    width: 8.7cm;
+    min-height: 6.7cm;
+    border: 1px solid #171717;
+    margin-bottom: 4rem;
+    position: relative;
+
+    .icard-university {
+        @apply flex items-start gap-1;
+        padding: 2px;
+    }
+
+    .university-logo {
+        @apply w-12 h-12 object-contain;
+    }
+
+    .iu-title {
+        @apply font-bold leading-tight;
+        font-size: 9px;
+    }
+
+    .un-title {
+        margin-bottom: 1px;
+
+    }
+
+    .iu-center {
+        margin-bottom: 1px;
+        font-size: 9px;
+    }
+
+    .iu-address {
+        @apply text-[8px] font-medium;
+    }
+
+    .ic-perosnal-info {
+        @apply flex justify-between gap-2 px-2 pt-1;
+        font-size: 9px;
+
+        .ic-personal {
+            @apply font-bold;
+            margin-bottom: 2px;
+        }
+    }
+
+    .student-img {
+        @apply w-14 h-14 border border-slate-800 object-contain;
+    }
+
+    .ic-address {
+        @apply px-2 w-8/12;
+        font-size: 9px;
+
+        .address {
+            @apply font-normal;
+            font-size: 8px;
+        }
+    }
+
+    .ic-bardcode {
+        position: absolute;
+        left: 4px;
+        bottom: 4px;
+    }
+
+    .ic-sign {
+        font-size: 9px;
+        padding: 8px;
+        text-align: center;
+        font-weight: bold;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+    }
+
+
+    .ic-note {
+        @apply px-2 py-1;
+        font-size: 8px;
+    }
+
+    .ic-info {
+        @apply px-2 pt-1 grid grid-cols-2 gap-x-2;
+        font-size: 9px;
+
+        div {
+            margin-bottom: 2px;
+        }
+    }
+}
+
+
+.icard-break {
+    height: 0;
+    page-break-after: always;
+    break-after: page;
+    @apply mb-8;
+}

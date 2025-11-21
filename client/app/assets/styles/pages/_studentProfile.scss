@@ -1,0 +1,177 @@
+
+//tabs css starts here
+
+.tabs1 {
+	display: flex;
+    gap: 0 20px;
+    justify-content: center;
+	flex-wrap: wrap;
+}
+.tabs1 .tab-label {
+    width: 110px;
+	order: 1; // Put the labels first
+	display: block;
+    border: none;
+    // margin-right: 20px;
+    padding: 1rem 1rem;
+    font-size:50px;
+    cursor: pointer;
+    transition: background ease 0.2s; 
+    // z-index: 20;
+    color:#c4c4c4 ;
+    text-align: center;
+    // @apply shadow-sm;
+
+  span {margin-top: 6px; display:block; font-size: 14px; line-height: 20px; font-weight: 500; text-align:center; color: var(--neutral-200); transition: color 0.2s ease;}
+  .icon-border {width: 100%; height: 64px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--neutral-50); border-radius: 12px; padding:15px; font-size: 27px; line-height: 35px; color: var(--neutral-400); background: var(--neutral-50); transition: border-color 0.2s ease, background 0.2s ease;}
+}
+
+.tabs1 {
+    .tab-radio:checked {
+        + .tab-label {
+            span {color: var(--neutral-400);}
+            .icon-border {border-color: var(--neutral-100); background: #fff;}
+        }
+    }
+}
+.tabs1 .tab-label:hover {
+   transition: background ease 0.2s;
+  } 
+ .tabs1 .tab1 {
+   order: 99; // Put the tabs last
+   flex-grow: 1;
+   width: 100%;
+   display: none;
+//    padding: 1.25rem;
+//    background:#fff;
+//    @apply  rounded-2xl;
+ }
+ .tabs1 .tab-radio {
+	display: none;
+}
+.tabs1 .tab-radio:checked + .tab-label {
+	  
+    border-left: 0px solid grey;
+    border-top: 0px solid grey;
+    border-right: 0px solid grey;
+    border-bottom: 0px solid red;
+    color:#000;
+    text-align: center;
+    
+    
+}
+.tabs1 .tab-radio:checked + .tab-label + .tab1 {
+	display: block;
+    // border:1px solid rgb(227, 227, 227);
+}
+
+@media (max-width: 45em) {
+    .tabs1 .tab1,
+    .tabs1 .tab-label {
+      order: initial;
+    }
+    .tabs1 .tab-label {
+      width: 100%;
+      margin-right: 0;
+      border-radius:0px; 
+      font-size:20px;
+      padding:0px;
+      margin:0px;
+      margin-top:1px;
+      background:grey;
+    }
+    .tabs1 .tab-radio:checked + .tab-label {
+      
+      border-bottom: 1px solid #fff;background:rgb(246, 175, 175)
+  }
+    .tabs1 .tab-radio:checked + .tab-label + .tab1 {
+      
+      margin-top:-1px;
+  }
+  span{display:inline;font-size:20px; text-align:center;margin-top:0px;}
+  .icon-border{border:0px solid grey; height:auto; width:auto;background:none;border-radius: 0px;  }
+  }
+//tabs css ends here
+
+
+.info-card {
+  @apply rounded-md bg-white border border-[#e5e5ec] p-6;
+}
+
+.order-list {
+  @apply text-sm;
+
+  li:not(:last-child) {
+      @apply mb-2;
+  }
+}
+
+.info-container {
+  @apply grid lg:grid-cols-3 lg:gap-4 md:grid-cols-2 gap-6 grid-cols-1;
+
+      .text-label {
+          font-size: .813rem;
+      }
+
+      .text-value {
+          @apply mt-[2px] font-medium;
+      }
+
+      .img-wrapper {
+          @apply flex items-center lg:gap-20 gap-10;
+
+          .img-holder {
+              .text-label {
+                  @apply mt-1 text-center;
+              }
+          }
+      }
+}
+
+.info-container-2 {
+  @apply grid grid-cols-4 gap-4;
+
+      .text-label {
+          font-size: .813rem;
+      }
+
+      .text-value {
+          @apply mt-[2px] font-medium;
+      }
+
+      .img-wrapper {
+          @apply flex items-center  gap-20;
+
+          .img-holder {
+              .text-label {
+                  @apply mt-1 text-center;
+              }
+          }
+      }
+}
+
+.info-container-4 {
+  @apply grid grid-cols-2 gap-4;}
+  .info-container-3 {
+      @apply grid grid-cols-2 gap-4;
+  
+          .text-label {
+              font-size: .813rem;
+          }
+  
+          .text-value {
+              @apply mt-[2px] font-medium;
+          }
+  
+          .img-wrapper {
+              @apply flex items-center  gap-20;
+  
+              .img-holder {
+                  .text-label {
+                      @apply mt-1 text-center;
+                  }
+              }
+          }
+  }
+      .info-container-5 {
+          @apply grid ;}

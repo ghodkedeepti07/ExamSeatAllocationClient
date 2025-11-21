@@ -1,0 +1,159 @@
+// *******  Buttons  ******* //
+
+.btn-wrapper {@apply mt-6 flex flex-wrap gap-4;
+    &.center {@apply justify-center;}
+    &.end { @apply justify-end;}
+    &-alt { @apply mt-0;}
+}
+
+// *******  Common Button Class ******* //
+
+.btn {
+    @apply px-7 font-semibold;
+
+    &.btn-sm {
+        @apply px-4 text-xs;
+    }
+    
+    &:disabled {
+        @apply opacity-60 text-white;
+    }
+}
+
+
+// *******  Solid Buttons ******* //
+
+.btn-solid {
+    @apply border-slate-600 text-white bg-slate-600 hover:border-slate-700 hover:bg-slate-700;
+
+    &.btn-main {
+        @apply border-indigo-600 bg-indigo-600 hover:border-indigo-700 hover:bg-indigo-700;
+    }
+
+    &.btn-danger {
+        @apply border-red-600 bg-red-600 hover:border-red-700 hover:bg-red-700;
+    }
+
+    &.btn-success {
+       @apply border-green-600 bg-green-600 hover:border-green-700 hover:bg-green-700;
+    }
+}
+
+
+// *******  Outline Buttons ******* //
+
+.btn-outline {
+    @apply border-slate-600 bg-transparent text-slate-600 hover:border-slate-700 hover:bg-slate-700 hover:text-white;
+
+    &.btn-main {
+        @apply border-indigo-600 text-indigo-600 hover:border-indigo-700 hover:bg-indigo-700 hover:text-white;
+    }
+
+    &.btn-success {
+        @apply border-green-600 text-green-600 hover:border-green-700 hover:bg-green-700 hover:text-white;
+    }
+
+    &.btn-danger {
+        @apply border-red-600 text-red-600 hover:border-red-700 hover:bg-red-700 hover:text-white;
+    }
+}
+
+// *******  Rounded FAB Buttons ******* //
+
+.btn-round {
+    @apply  w-12 h-12 p-0 bg-transparent rounded-full text-slate-600 hover:text-white;
+
+    &.btn-main {
+        @apply bg-emerald-500 text-white border-emerald-500  hover:border-emerald-600 hover:bg-emerald-600;
+    }
+}
+
+.fab-holder {
+    @apply fixed bottom-8 right-8 z-50;
+
+    .btn {
+        @apply tooltip tooltip-left;
+    }
+}
+
+
+
+// *******  Button Link ******* //
+
+.btn-link {
+    @apply px-5 no-underline hover:border-slate-700 hover:bg-slate-700 hover:text-white; 
+
+    &.btn-main {
+        @apply  text-indigo-600 hover:border-indigo-700 hover:bg-indigo-700 hover:text-white hover:no-underline;
+    }
+}
+
+.btn-ghost:hover{
+    @apply bg-transparent;
+}
+
+
+// *******  Rounded Action Buttons ******* //
+
+.action-holder {
+    @apply mt-4 flex justify-center items-center border rounded-full w-8 h-8 transition-all tooltip;
+    
+    &.primary {
+        @apply border-indigo-600;
+
+        i {
+            @apply text-indigo-600;
+        }
+
+        &:hover {
+            @apply bg-indigo-600;
+        }
+    }
+
+    &.danger {
+        @apply border-red-600;
+
+        i {
+            @apply text-red-600;
+        }
+
+        &:hover {
+            @apply bg-red-600;
+        }
+    }
+
+    &:hover {
+        @apply cursor-pointer;
+
+        i {
+            @apply text-white;
+        }
+    }
+    
+}
+
+// *******  Icons Holder & Classes ******* //
+
+.icon-holder {
+    @apply flex gap-6;
+
+    .icon {
+        @apply tooltip cursor-pointer text-2xl;
+
+        &.icon-success {
+            @apply text-green-600 tooltip-left;
+        }
+
+        &.icon-danger {
+            @apply text-red-600 tooltip-left;
+        }
+    }
+}
+
+.icon-container {
+    @apply text-center text-lg;
+
+    .ic-success {
+        @apply text-green-600 cursor-pointer;
+    }
+}

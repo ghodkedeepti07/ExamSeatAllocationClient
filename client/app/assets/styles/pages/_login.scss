@@ -1,0 +1,383 @@
+.login-wrapper {
+    min-height: 100vh;
+    background-image: linear-gradient(to bottom, rgba(#000, 0.5)), url('../../../img/srt-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  
+    .container {
+      height: 100vh;
+  
+      .card-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        width: auto;
+
+        .box-card-holder {
+            width: 500px;
+            padding: 3rem 2rem;
+            background-color: #fff;
+            border-radius: 0.5rem;
+            box-shadow: 0px 16px 32px rgba(23, 23, 23, 0.04);
+        }
+      }
+    }
+  
+    
+    .login-details {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      text-align: center;
+      justify-content: center;
+      flex-basis: calc(100vh - 48px);
+  
+      .university-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+  
+        .Un-logo {
+          // width: 64px;
+          width: 100px;
+          height: auto;
+        }
+  
+        .Un-name {
+          font-size: 1.25rem;
+          font-weight: 600;
+          text-transform: capitalize;
+          color: #171717;
+        }
+      }
+  
+      .login-form-details {
+        display: flex;
+        flex-direction: column;
+  
+        .login-info {
+          margin-bottom: 1.5rem;
+        }
+  
+        .login-inputs {
+          display: flex;
+          flex-direction: column;
+          gap: 32px;
+  
+          .p-inputtext {
+            width: 100%;
+            background-color: transparent;
+            border: 1px solid #707070;
+            font-size: 1rem;
+            color: #495057;
+            background-color: #ffffff;
+            padding: 0.75rem 0.75rem;
+            appearance: none;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s, -webkit-box-shadow 0.2s;
+
+            &:focus {
+                outline: 0 none;
+                outline-offset: 0;
+                box-shadow: 0 0 0 0.25px var(--primary-400);
+                border-color: var(--primary-400);
+            }
+
+            &.input-invalid {
+              border: 1px solid var(--red);
+            }
+          }
+        }
+  
+        .forgot-password {
+          text-align: right;
+          margin: 0.5rem 0 1.25rem 0;
+  
+          a {
+            text-decoration: none;
+            font-size: 0.813rem;
+  
+            &:hover {
+              color: var(--blue);
+            }
+          }
+        }
+  
+        .btn-alt {
+          justify-content: center;
+        }
+
+        &.forgot-from {
+
+          .login-inputs {
+            margin-bottom: 2rem;
+            display: block;
+            text-align: right;
+
+            & > .input-holder:not(:last-child) {
+              margin-bottom: 1.5rem;
+            }
+
+            .input-holder {
+              small {
+                font-size: 0.75rem;
+                color: var(--red);
+              }
+            }
+          }
+
+          .forgot-password {
+            text-align: center;
+            margin-top: 0.5rem;
+            a {
+              text-decoration: none;
+              font-size: 1rem;
+            }
+          }
+        }
+      }
+  
+      .form-container {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+  
+        .info-guide {
+          display: flex;
+          flex-direction: column;
+          gap: 8px; //5px
+  
+          .info-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #595959;
+          }
+  
+          .user-details {
+            color: #595959;
+            line-height: 1.5;
+  
+            span {
+              font-weight: 600;
+              color: #595959;
+            }
+  
+            .otp-mobile,
+            .otp-email {
+              color: #595959;
+              font-weight: 600;
+            }
+          }
+        }
+  
+        .otp-inputs {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+  
+          input {
+            width: 40px;
+            height: 40px;
+            background-color: #F7FAFD;
+            border: 1px solid #BFDBF2;
+            color: #3F3F3F;
+            border-radius: 4px;
+            text-align: center;
+  
+            &:focus {
+              outline: none;
+              border: 1px solid #80bdff;
+              box-shadow: 0 0 0 0.2rem rgb(0 123 255 / 25%);
+            }
+          }
+        }
+  
+        .p-inputtext {
+          background-color: transparent;
+          border: 1px solid #595959;
+        }
+  
+        .p-password-input {
+          width: 100%;
+        }
+  
+        .resend-otp {
+          font-size: 0.875rem;
+          color: #595959;
+  
+          .resend {
+            font-weight: 600;
+            color: #595959;
+            cursor: pointer;
+          }
+        }
+  
+        .btn-container {
+          text-align: center;
+  
+          .cta-primary {
+            justify-content: center;
+            width: 100%;
+            margin-bottom: 0.25rem;
+          }
+  
+          a {
+            font-size: 0.875rem;
+            text-decoration: none;
+          }
+        }
+  
+  
+      }
+  
+    }
+  
+    .language-dropdown {
+      text-align: right;
+  
+      .p-dropdown {
+        width: 130px;
+        border: none;
+        box-shadow: none;
+        margin-top: 0;
+        border-radius: 6px;
+        // background-color: var(--bg-body);
+  
+        .p-dropdown-label {
+          flex: 0 1 auto;
+          flex-basis: 90px;
+        }
+  
+        .p-inputtext {
+          font-family: "Rubik";
+          font-size: 0.875rem;
+          color: #171717;
+        }
+      }
+    }
+  
+    .login-left {
+      padding: 1.5rem 3rem 1.5rem 3rem;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+  
+  
+  
+    }
+  
+    .login-right {
+      // background-color: #E7EEFD;
+      // padding: 2.5rem 3rem;
+      // height: 100vh;
+  
+      // .product-item {
+      //   .carousel-container {
+      //     display: flex;
+      //     flex-direction: column;
+      //     gap: 48px;
+  
+      //     .carousel-details {
+      //       display: flex;
+      //       flex-direction: column;
+      //       gap: 24px;
+      //       color: #171717;
+  
+      //       .carousel-title {
+      //         font-weight: 600;
+      //         font-size: 24px;
+      //       }
+      //     }
+  
+      //     .carousel-img {
+      //       img {
+      //         display: block;
+      //         max-width: 100%;
+      //         height: auto;
+      //         border: 2px solid $black;
+      //         border-radius: 8px;
+      //       }
+      //     }
+      //   }
+  
+      // }
+  
+      // .p-carousel-indicators {
+      //   .p-carousel-indicator {
+      //     button {
+      //       border-radius: 4px;
+      //     }
+      //   }
+      // }
+  
+    }
+  }
+
+// Temporary Prime CSS
+
+.p-inputgroup > .p-component,
+.p-inputgroup > .p-inputwrapper > .p-inputtext,
+.p-inputgroup > .p-float-label > .p-component {
+  border-radius: 0;
+  margin: 0;
+}
+.p-inputgroup > .p-component + .p-inputgroup-addon,
+.p-inputgroup > .p-inputwrapper > .p-inputtext + .p-inputgroup-addon,
+.p-inputgroup > .p-float-label > .p-component + .p-inputgroup-addon {
+  border-left: 0 none;
+}
+.p-inputgroup > .p-component:focus,
+.p-inputgroup > .p-inputwrapper > .p-inputtext:focus,
+.p-inputgroup > .p-float-label > .p-component:focus {
+  z-index: 1;
+}
+.p-inputgroup > .p-component:focus ~ label,
+.p-inputgroup > .p-inputwrapper > .p-inputtext:focus ~ label,
+.p-inputgroup > .p-float-label > .p-component:focus ~ label {
+  z-index: 1;
+}
+
+.p-inputgroup-addon:first-child,
+.p-inputgroup button:first-child,
+.p-inputgroup input:first-child,
+.p-inputgroup > .p-inputwrapper:first-child,
+.p-inputgroup > .p-inputwrapper:first-child > .p-inputtext {
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+
+.p-inputgroup .p-float-label:first-child input {
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+
+.p-inputgroup-addon:last-child,
+.p-inputgroup button:last-child,
+.p-inputgroup input:last-child,
+.p-inputgroup > .p-inputwrapper:last-child,
+.p-inputgroup > .p-inputwrapper:last-child > .p-inputtext {
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+
+.p-inputgroup .p-float-label:last-child input {
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+
+.p-float-label > label {
+    left: 0.5rem;
+    color: rgba(255, 255, 255, 0.6);
+    transition-duration: 0.2s;
+  }
+  
+  .p-float-label > .p-invalid + label {
+    color: #ef9a9a;
+  }
+
+  .p-input-icon-left.p-float-label > label {
+    left: 2rem;
+  }

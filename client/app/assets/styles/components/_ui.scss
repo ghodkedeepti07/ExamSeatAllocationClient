@@ -1,0 +1,304 @@
+// *******  Tabs ******* //
+
+.tabs {
+    .tab {--tab-padding: 1.5rem; height: 46px;}
+}
+
+// *******  Steps ******* //
+
+.steps .step-primary + .step-primary::before, .steps .step-primary::after {
+    @apply bg-indigo-600 cursor-pointer;
+}
+
+.steps .step-primary {
+    @apply font-bold;
+}
+
+.steps .step { 
+    min-width: 12rem; cursor: pointer; // 20 rem
+}
+
+// *******  Notes  ******* //
+
+.note-holder {
+    @apply flex flex-row items-center justify-between gap-7;
+}
+
+.note {
+    @apply rounded-lg px-6 py-4 text-sm text-slate-700;
+
+    .note-title {
+        @apply mb-2 text-base font-semibold;
+    }
+
+    &.note-main {
+        @apply border border-blue-400 bg-blue-50;
+    }
+
+    ul {
+        @apply list-disc mt-1 ml-4;
+
+        li {
+            @apply mt-1;
+        }
+    }
+}
+
+
+// *******  Collapse  ******* //
+
+.collapse-container {
+    .collapse {
+        @apply bg-white border-white rounded-t-lg rounded-b-none;
+
+        .collapse-title {
+            // @apply flex items-center justify-between shadow-sm;
+
+           .title {
+             @apply text-base;
+           }
+           
+        }
+
+        .collapse-content {
+            @apply bg-[hsl(0,0%,99%)] border-t; //fafafa
+
+            video {
+                @apply h-80 rounded-lg mb-3 mt-6 mx-auto;
+            }
+        
+            .ac-desc {
+                @apply text-slate-500 max-w-lg mx-auto mb-6;
+            }
+        }
+
+        &:not(:last-child) {
+            @apply mb-4;
+        }
+
+        // Collapse Design 2 
+
+        &.collapse-2 {
+
+            .collapse-content  {
+                @apply border-2 bg-blue-50;
+
+                .content-title {
+                    @apply flex gap-4;
+
+                    .title {
+                        @apply  text-base text-slate-600 font-medium ;
+                    }
+                }
+            }
+        }
+
+         &.collapse-border {
+            @apply border border-slate-300 rounded;
+
+            // .collapse-content {
+            //     @apply bg-white;
+            // }
+        }
+
+        &.collapse-box {
+            @apply bg-slate-50 border border-slate-200 rounded-b-lg;
+
+            .collapse-content {
+                @apply bg-white;
+            }
+        }
+
+        &.collapse-add {
+            @apply bg-slate-50 border border-slate-200 rounded-b-lg;
+
+            input[type="checkbox"].collapse-check {
+                width: 90%;
+            }
+
+            .collapse-title {
+                
+                &::after {
+                    right: 10rem;
+                }
+
+                .ct-main-title {
+                    @apply -mt-2;
+                }
+            }
+
+            .collapse-content {
+                @apply bg-white;
+            }
+        }
+    }
+}
+
+
+// *******  Collapse Cards ******* //
+
+.card-container {
+    @apply flex items-center flex-wrap gap-10;
+
+        .custom-card   {
+            @apply w-96 mt-6 shadow-sm;
+
+            .cc-title {
+                @apply bg-sky-100 text-sm p-4 font-medium;
+                
+            }
+
+            .cc-content {
+                @apply bg-white p-4;
+
+                .card-details {
+                    @apply flex-1 text-sm font-medium;
+
+                    .card-label {
+                        @apply text-slate-500;
+                    }
+                    .card-value {
+                        @apply mt-1
+                    }
+                }
+
+            }
+
+            &.custom-card-max {
+                @apply max-w-[307px] ;
+
+                .details {
+                    @apply flex items-center gap-4;
+                }
+
+                
+
+                .cc-text {
+                    @apply text-lg font-bold w-52 text-center mx-auto mt-4;
+                    color: var(--text-empty);
+                }
+            }
+        }
+}
+
+
+// *******  Card Rounded Count ******* //
+
+.rounded-count {
+    @apply flex items-center justify-center rounded-full font-bold bg-sky-200 p-2 w-8 h-8;
+
+    &.white {
+        @apply bg-white
+    }
+}
+
+// *******  Custom Badge ******* //
+
+.badge-green {
+    @apply py-1 px-2 bg-green-500 text-white rounded-md text-xs;
+
+    &-light {
+        @apply text-green-600 bg-green-100 font-medium;
+    }
+}
+
+.badge-orange {
+    @apply py-1 px-2 bg-orange-500 text-white rounded-md text-xs;
+
+    &-light {
+        @apply text-orange-600 bg-orange-100 font-medium;
+    }
+}
+
+.badge-yellow {
+    @apply py-1 px-2 bg-yellow-500 text-white rounded-md text-xs;
+
+    &-light {
+        @apply text-yellow-600 bg-yellow-100 font-medium;
+    }
+}
+
+.badge-violet {
+    @apply py-1 px-2 bg-violet-500 text-white rounded-md text-xs;
+
+    &-light {
+        @apply text-violet-600 bg-violet-100 font-medium;
+    }
+}
+
+.badge-blue {
+    @apply py-1 px-2 bg-blue-500 text-white rounded-md text-xs;
+
+    &-light {
+        @apply text-blue-600 bg-blue-100 font-medium;
+    }
+}
+
+.badge-red {
+    @apply py-1 px-2 bg-red-500 text-white rounded-md text-xs;
+
+    &-light {
+        @apply text-red-600 bg-red-100 font-medium;
+    }
+}
+
+.badge-large {
+    @apply p-4 rounded-lg font-medium;
+}
+
+
+// *******  Tree structure ******* //
+
+.tree-structure {
+    @apply mt-6;
+
+    .tree-inputs {
+        @apply ml-10;
+    }
+
+    .form-group {
+        @apply mt-4;
+
+        .form-control {
+            @apply w-32;
+        }
+
+    }
+
+    .radio-tree {
+        @apply mt-4;
+
+        li:not(:first-child) {
+            @apply ml-10 mt-4;
+        }
+    }
+
+    & + .tree-structure {
+        @apply mt-6;
+    }
+
+}
+
+// *******  Box Selection  ******* //
+
+.box-selection {
+    @apply px-4 py-6 bg-white shadow-xl text-slate-600 rounded text-center cursor-pointer hover:border-2 hover:border-green-300 transition-all hover:bg-green-50;
+
+    .bs-icon {
+        @apply mb-4;
+
+        i {
+            @apply text-5xl ;
+        }
+    }
+
+    .bs-text {
+        @apply text-sm font-bold;
+    }
+}
+
+// *******  toggle Switch  ******* //
+
+.toggle-primary:checked {
+    @apply bg-indigo-600;
+}

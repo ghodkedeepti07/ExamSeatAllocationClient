@@ -1,0 +1,52 @@
+@forward "eventSelection";
+
+@forward "login";
+@forward "icard";
+@forward "studentProfile";
+
+// *******  All Page Titles & Page Related CSS ******* //
+.page-title {
+    @apply text-xl font-bold;
+}
+
+.sec-title {
+    @apply text-base font-semibold text-slate-700;
+}
+
+.divider {
+    @apply my-2;
+
+    &::before {
+        @apply bg-[#dedede65];
+    }
+
+    &::after {
+        @apply bg-[#dedede65];
+    }
+}
+
+.text-link {
+    @apply text-blue-500 hover:text-blue-700 hover:underline cursor-pointer; 
+}
+
+// *******  Manual Eligibility Processing ******* //
+
+.color-box {
+    @apply p-4 font-medium text-sm text-slate-700 border-slate-200 border;
+
+    &.purple {
+        background-color:  #eae4f2de;
+    }
+
+    &.emerald {
+        background-color: #dcf1f1a4;
+    }
+
+    &.rose {
+        background-color: #ffdce6ce;
+    }
+
+    &.grey {
+        background-color: #F3F3F3;
+    }
+}

@@ -1,0 +1,62 @@
+.msg-modal {
+    @apply text-center;
+
+    .modal-box {
+        @apply max-h-96;
+    }
+
+    .success-lottie {
+        @apply w-32;
+    }
+
+    .mm-title {
+        @apply text-3xl font-bold mb-2;
+    }
+
+    .mm-text {
+        @apply font-medium text-sm;
+    }
+
+    .error-msg {
+        @apply text-sm mt-2 font-medium text-red-500;
+    }
+
+    .modal-action {
+        @apply justify-center;
+    }
+}
+
+
+.success-modal {
+    @apply text-center;
+
+    &.p-dialog  {
+        .p-dialog-header {
+            @apply hidden;
+    
+            .p-dialog-header-icons {
+                @apply hidden;
+            }
+        }
+    
+        .p-dialog-content {
+            @apply rounded-xl p-8;
+        }
+    }
+
+    .success-lottie {
+        @apply w-32;
+    }
+
+    .sl-title {
+        @apply text-3xl font-bold mb-2;
+    }
+
+    .sl-text {
+        @apply font-medium text-sm;
+    }
+
+    .btn {
+        @apply mt-4;
+    }
+}
